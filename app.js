@@ -70,6 +70,6 @@ app.post("/add-veh", async (req, res) => {
 
 app.listen(3000, () => {
 
-    console.log("server started")
+    console.log("Server Started")
 
 })
